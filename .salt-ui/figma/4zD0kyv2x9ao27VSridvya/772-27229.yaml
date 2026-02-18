@@ -1,0 +1,238 @@
+component: Wrapper [COMP]
+tailwindcss:
+  - w-[1512px]
+  - h-[982px]
+  - bg-[#ffffff]
+children:
+  - component: Banner [COMP]
+    tailwindcss:
+      - w-[826px]
+      - h-[932px]
+      - bg-[#12126a]
+      - rounded-[24px]
+    children:
+      - content_text: Register Page
+  - component: Container [COMP]
+    tailwindcss:
+      - flex
+      - flex-col
+      - gap-[24px]
+      - w-[403px]
+      - h-[609px]
+    children:
+      - component: HeaderForm [COMP]
+        tailwindcss:
+          - flex
+          - flex-col
+          - gap-[16px]
+          - w-[403px]
+          - h-[120px]
+        children:
+          - component: Logo [COMP]
+            tailwindcss:
+              - flex
+              - flex-row
+              - items-end
+              - w-[158px]
+              - h-[31px]
+            children:
+              - content_text: DASHBOARD
+          - content_text: Sign In
+          - content_text: Fill your credentials to continue
+      - component: Divider [COMP]
+        tailwindcss:
+          - w-[403px]
+          - h-[1px]
+          - border
+          - border-[1px]
+          - border-[#dee1e7]
+      - component: ContainerForm [COMP]
+        tailwindcss:
+          - flex
+          - flex-col
+          - gap-[16px]
+          - w-[403px]
+          - h-[295px]
+        children:
+          - component: InputGroup [COMP]
+            tailwindcss:
+              - flex
+              - flex-col
+              - gap-[4px]
+              - w-[403px]
+              - h-[50px]
+            children:
+              - component: Label [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-row
+                  - items-center
+                  - w-[36px]
+                  - h-[14px]
+                children:
+                  - content_text: Email
+                  - content_text: '*'
+              - component: Input
+                children:
+                  - component: Frame 2
+                    children:
+                      - component: Icon / mail
+                        children:
+                          - component: Vector
+                          - component: Vector
+                      - content_text: something@mail.com
+                  - component: Icon / circle-fading-arrow-up
+                    children:
+                      - component: Vector
+                      - component: Vector
+                      - component: Vector
+                      - component: Vector
+                      - component: Vector
+                      - component: Vector
+                      - component: Vector
+              - content_text: This is the supporting text
+          - component: InputEmail
+            children:
+              - component: Frame 3
+                children:
+                  - content_text: Password
+                  - content_text: '*'
+              - component: Frame 1
+                children:
+                  - component: Frame 2
+                    children:
+                      - component: Icon / mail
+                        children:
+                          - component: Vector
+                          - component: Vector
+                      - content_text: Enter your password
+                  - component: Icon / eye-off
+                    children:
+                      - component: Vector
+                      - component: Vector
+                      - component: Vector
+                      - component: Vector
+              - content_text: This is the supporting text
+          - component: Checkbox [COMP]
+            tailwindcss:
+              - flex
+              - flex-row
+              - gap-[13px]
+              - w-[121px]
+              - h-[16px]
+            children:
+              - component: Checkbox
+                children:
+                  - component: Background
+              - content_text: Remember me
+          - component: Button
+            children:
+              - component: Icon / circle-dashed
+                children:
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+              - content_text: Sign In
+              - component: Icon / circle-dot-dashed
+                children:
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+          - component: Button
+            children:
+              - component: Icon / circle-dashed
+                children:
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+              - content_text: Forgot Password
+              - component: Icon / circle-dot-dashed
+                children:
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+          - content_text: Don’t have an account? Create Account
+      - component: DividerWithText [COMP]
+        tailwindcss:
+          - flex
+          - flex-col
+          - gap-[24px]
+          - w-[403px]
+          - h-[1px]
+        children:
+          - component: Line 16
+          - component: Frame 2608322
+            children:
+              - content_text: Or
+      - component: ContainerColumn [COMP]
+        tailwindcss:
+          - flex
+          - flex-col
+          - gap-[16px]
+          - w-[403px]
+          - h-[96px]
+        children:
+          - component: Button
+            children:
+              - component: google
+                children:
+                  - component: vector
+                  - component: vector
+                  - component: vector
+                  - component: vector
+              - content_text: Continue with Google
+              - component: Icon / circle-dot-dashed
+                children:
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+          - component: Button
+            children:
+              - component: microsoft
+                children:
+                  - component: microsoft
+                    children:
+                      - component: yeloow
+                      - component: blue
+                      - component: green
+                      - component: red
+              - content_text: Continue with Microsoft
+              - component: Icon / circle-dot-dashed
+                children:
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector
+                  - component: Vector

@@ -1,0 +1,1657 @@
+component: page wrapper [COMP]
+tailwindcss:
+  - flex
+  - flex-col
+  - w-[1440px]
+  - h-[1005px]
+  - bg-[#001a41]
+children:
+  - component: top nav container [COMP]
+    tailwindcss:
+      - flex
+      - flex-col
+      - pt-[12px]
+      - pr-[100px]
+      - pl-[100px]
+      - w-[1440px]
+      - h-[48px]
+      - bg-[#f9f9f9]
+    children:
+      - component: top navigation [COMP]
+        tailwindcss:
+          - w-[1240px]
+          - h-[36px]
+        children:
+          - component: right nav [COMP]
+            tailwindcss:
+              - flex
+              - flex-row
+              - justify-end
+              - gap-[64px]
+              - w-[273px]
+              - h-[36px]
+            children:
+              - component: Find a store
+                children:
+                  - content_text: Temukan Kami
+              - component: Select Language
+                children:
+                  - component: Language 2
+                    children:
+                      - component: ID
+                        children:
+                          - component: Flag / ID
+                            children:
+                              - component: red
+                              - component: white
+                      - component: Desktop / Global Navigation Item / Menu
+                        children:
+                          - content_text: ID
+                          - component: Highlight
+                  - component: Divider
+                    children:
+                      - component: Divider
+                  - component: Language 1
+                    children:
+                      - component: USA
+                        children:
+                          - component: Flag / USA
+                            children:
+                              - component: Mask
+                              - component: Mask
+                              - component: Rectangle 512
+                                children:
+                                  - component: Path
+                                  - component: Rectangle 511
+                                  - component: Rectangle 511
+                                  - component: Rectangle 511
+                                  - component: Rectangle 511
+                                  - component: Rectangle 511
+                                  - component: Rectangle 511
+                                  - component: Rectangle 511
+                              - component: Rectangle 511
+                              - component: Oval 43
+                                children:
+                                  - component: Path
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                                  - component: Oval 43
+                      - component: Desktop / Global Navigation Item / Menu
+                        children:
+                          - content_text: EN
+          - component: left nav [COMP]
+            tailwindcss:
+              - flex
+              - flex-row
+              - gap-[32px]
+              - w-[266px]
+              - h-[36px]
+            children:
+              - component: Desktop / Global Navigation Item / Menu
+                children:
+                  - content_text: Personal
+                  - component: Highlight
+              - component: Desktop / Global Navigation Item / Menu
+                children:
+                  - content_text: Business
+              - component: Desktop / Global Navigation Item / Menu
+                children:
+                  - content_text: ABOUT US
+  - component: main nav container [COMP]
+    tailwindcss:
+      - flex
+      - flex-col
+      - w-[1440px]
+      - h-[81px]
+    children:
+      - component: main navigation container [COMP]
+        tailwindcss:
+          - flex
+          - flex-row
+          - w-[1440px]
+          - h-[80px]
+          - bg-[#ffffff]
+        children:
+          - component: main navigation [COMP]
+            tailwindcss:
+              - flex
+              - flex-row
+              - justify-between
+              - items-center
+              - pt-[16px]
+              - pr-[100px]
+              - pb-[16px]
+              - pl-[100px]
+              - w-[1440px]
+              - h-[80px]
+              - bg-[#ffffff]
+            children:
+              - component: Text Logo
+                children:
+                  - content_text: Telkomsel
+              - component: container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-row
+                  - justify-end
+                  - items-center
+                  - gap-[32px]
+                  - w-[680px]
+                  - h-[48px]
+                children:
+                  - component: menu container flex [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - items-center
+                      - gap-[24px]
+                      - w-[484px]
+                      - h-[48px]
+                    children:
+                      - component: button dropdown continer [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - w-[103px]
+                          - h-[48px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: button dropdown [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[103px]
+                              - h-[48px]
+                            children:
+                              - content_text: Indihome
+                              - component: major / ico_chevron_down
+                                children:
+                                  - component: guides / 24px
+                                    children:
+                                      - component: PixelGrid
+                                        children:
+                                          - component: Offset
+                                            children:
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                          - component: Center
+                                            children:
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                      - component: Trim
+                                      - component: Grid
+                                        children:
+                                          - component: Line 5
+                                          - component: Line 6
+                                          - component: Line 5
+                                          - component: Line 6
+                                      - component: Diagonals
+                                        children:
+                                          - component: Line 1
+                                          - component: Line 2
+                                      - component: Square
+                                      - component: TallRectangle
+                                      - component: LongRectangle
+                                      - component: LargeCircle
+                                      - component: SmallCircle
+                                      - component: Outline
+                                  - component: Vector 1093 (Stroke)
+                      - component: button dropdown continer [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - w-[103px]
+                          - h-[48px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: button dropdown [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[103px]
+                              - h-[48px]
+                            children:
+                              - content_text: Indihome
+                              - component: major / ico_chevron_down
+                                children:
+                                  - component: guides / 24px
+                                    children:
+                                      - component: PixelGrid
+                                        children:
+                                          - component: Offset
+                                            children:
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                          - component: Center
+                                            children:
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                      - component: Trim
+                                      - component: Grid
+                                        children:
+                                          - component: Line 5
+                                          - component: Line 6
+                                          - component: Line 5
+                                          - component: Line 6
+                                      - component: Diagonals
+                                        children:
+                                          - component: Line 1
+                                          - component: Line 2
+                                      - component: Square
+                                      - component: TallRectangle
+                                      - component: LongRectangle
+                                      - component: LargeCircle
+                                      - component: SmallCircle
+                                      - component: Outline
+                                  - component: Vector 1093 (Stroke)
+                      - component: button dropdown continer [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - w-[103px]
+                          - h-[48px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: button dropdown [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[103px]
+                              - h-[48px]
+                            children:
+                              - content_text: Indihome
+                              - component: major / ico_chevron_down
+                                children:
+                                  - component: guides / 24px
+                                    children:
+                                      - component: PixelGrid
+                                        children:
+                                          - component: Offset
+                                            children:
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                          - component: Center
+                                            children:
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                      - component: Trim
+                                      - component: Grid
+                                        children:
+                                          - component: Line 5
+                                          - component: Line 6
+                                          - component: Line 5
+                                          - component: Line 6
+                                      - component: Diagonals
+                                        children:
+                                          - component: Line 1
+                                          - component: Line 2
+                                      - component: Square
+                                      - component: TallRectangle
+                                      - component: LongRectangle
+                                      - component: LargeCircle
+                                      - component: SmallCircle
+                                      - component: Outline
+                                  - component: Vector 1093 (Stroke)
+                      - component: button dropdown continer [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - w-[103px]
+                          - h-[48px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: button dropdown [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[103px]
+                              - h-[48px]
+                            children:
+                              - content_text: Indihome
+                              - component: major / ico_chevron_down
+                                children:
+                                  - component: guides / 24px
+                                    children:
+                                      - component: PixelGrid
+                                        children:
+                                          - component: Offset
+                                            children:
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                          - component: Center
+                                            children:
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                              - component: GridLines
+                                                children:
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                                  - component: Line
+                                      - component: Trim
+                                      - component: Grid
+                                        children:
+                                          - component: Line 5
+                                          - component: Line 6
+                                          - component: Line 5
+                                          - component: Line 6
+                                      - component: Diagonals
+                                        children:
+                                          - component: Line 1
+                                          - component: Line 2
+                                      - component: Square
+                                      - component: TallRectangle
+                                      - component: LongRectangle
+                                      - component: LargeCircle
+                                      - component: SmallCircle
+                                      - component: Outline
+                                  - component: Vector 1093 (Stroke)
+                  - component: button container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - justify-end
+                      - items-center
+                      - gap-[16px]
+                      - w-[164px]
+                      - h-[48px]
+                    children:
+                      - component: button
+                        children:
+                          - component: major / ico_placeholder
+                            children:
+                              - component: Guides
+                                children:
+                                  - component: PixelGrid
+                                    children:
+                                      - component: Offset
+                                        children:
+                                          - component: GridLines
+                                            children:
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                          - component: GridLines
+                                            children:
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                      - component: Center
+                                        children:
+                                          - component: GridLines
+                                            children:
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                          - component: GridLines
+                                            children:
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                              - component: Line
+                                  - component: Trim
+                                  - component: Grid
+                                    children:
+                                      - component: Line 5
+                                      - component: Line 6
+                                      - component: Line 5
+                                      - component: Line 6
+                                  - component: Diagonals
+                                    children:
+                                      - component: Line 1
+                                      - component: Line 2
+                                  - component: Square
+                                  - component: TallRectangle
+                                  - component: LongRectangle
+                                  - component: LargeCircle
+                                  - component: SmallCircle
+                                  - component: Outline
+                              - component: icon
+                      - component: button
+                        children:
+                          - component: .master Desktop Button
+                            children:
+                              - component: For OnClick
+                                children:
+                                  - component: Text
+                                    children:
+                                      - component: Text
+                                        children:
+                                          - component: major / ico_placeholder
+                                            children:
+                                              - component: Guides
+                                                children:
+                                                  - component: PixelGrid
+                                                    children:
+                                                      - component: Offset
+                                                        children:
+                                                          - component: GridLines
+                                                            children:
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                          - component: GridLines
+                                                            children:
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                      - component: Center
+                                                        children:
+                                                          - component: GridLines
+                                                            children:
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                          - component: GridLines
+                                                            children:
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                  - component: Trim
+                                                  - component: Grid
+                                                    children:
+                                                      - component: Line 5
+                                                      - component: Line 6
+                                                      - component: Line 5
+                                                      - component: Line 6
+                                                  - component: Diagonals
+                                                    children:
+                                                      - component: Line 1
+                                                      - component: Line 2
+                                                  - component: Square
+                                                  - component: TallRectangle
+                                                  - component: LongRectangle
+                                                  - component: LargeCircle
+                                                  - component: SmallCircle
+                                                  - component: Outline
+                                              - component: icon
+                                          - content_text: Sign In
+                                          - component: major / ico_placeholder
+                                            children:
+                                              - component: Guides
+                                                children:
+                                                  - component: PixelGrid
+                                                    children:
+                                                      - component: Offset
+                                                        children:
+                                                          - component: GridLines
+                                                            children:
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                          - component: GridLines
+                                                            children:
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                      - component: Center
+                                                        children:
+                                                          - component: GridLines
+                                                            children:
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                          - component: GridLines
+                                                            children:
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                              - component: Line
+                                                  - component: Trim
+                                                  - component: Grid
+                                                    children:
+                                                      - component: Line 5
+                                                      - component: Line 6
+                                                      - component: Line 5
+                                                      - component: Line 6
+                                                  - component: Diagonals
+                                                    children:
+                                                      - component: Line 1
+                                                      - component: Line 2
+                                                  - component: Square
+                                                  - component: TallRectangle
+                                                  - component: LongRectangle
+                                                  - component: LargeCircle
+                                                  - component: SmallCircle
+                                                  - component: Outline
+                                              - component: icon
+      - component: divider [COMP]
+        tailwindcss:
+          - w-[1440px]
+          - h-[1px]
+          - bg-[#cccfd3]
+  - component: main container [COMP]
+    tailwindcss:
+      - flex
+      - flex-col
+      - gap-[32px]
+      - pt-[40px]
+      - pr-[100px]
+      - pb-[40px]
+      - pl-[100px]
+      - w-[1440px]
+      - h-[876px]
+      - bg-[#ffffff]
+    children:
+      - component: main header container [COMP]
+        tailwindcss:
+          - flex
+          - flex-col
+          - gap-[42px]
+          - w-[1240px]
+          - h-[88px]
+        children:
+          - component: divider space [COMP]
+            tailwindcss:
+              - w-[186px]
+              - h-[6px]
+              - bg-[#ed0226]
+          - content_text: Trending Saat Ini
+      - component: container flex content [COMP]
+        tailwindcss:
+          - w-[1240px]
+          - h-[496px]
+        children:
+          - component: right container ads [COMP]
+            tailwindcss:
+              - w-[310px]
+              - h-[400px]
+              - rounded-[12px]
+            children:
+              - component: container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-col
+                  - gap-[16px]
+                  - w-[300px]
+                  - h-[363px]
+                children:
+                  - component: container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - gap-[4px]
+                      - w-[300px]
+                      - h-[20px]
+                    children:
+                      - content_text: Iklan
+                      - content_text: MiiTel - VoIP senaikan sales 2.5X
+                  - component: video container [COMP]
+                    tailwindcss:
+                      - w-[300px]
+                      - h-[271px]
+                      - rounded-[12px]
+                    children:
+                      - component: frame video [COMP]
+                        tailwindcss:
+                          - w-[300px]
+                          - h-[271px]
+                          - bg-[#8c99ac]
+                          - rounded-[12px]
+                        children:
+                          - component: icon play [COMP]
+                            tailwindcss:
+                              - w-[70px]
+                              - h-[71px]
+                              - bg-[#e50021]
+                              - rounded-[576px]
+                              - opacity-[80%]
+                            children:
+                              - component: play icon [COMP]
+                                tailwindcss:
+                                  - w-[21px]
+                                  - h-[25px]
+                                  - bg-[#ffffff]
+                                  - rounded-[4px]
+                  - component: Button container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - w-[298px]
+                      - h-[40px]
+                      - bg-[#ffffff]
+                    children:
+                      - component: button
+                        children:
+                          - component: content
+                            children:
+                              - content_text: Cek Selengkapnya
+          - component: center container [COMP]
+            tailwindcss:
+              - flex
+              - flex-col
+              - justify-end
+              - items-center
+              - gap-[16px]
+              - w-[602px]
+              - h-[496px]
+            children:
+              - component: thumbnail container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-col
+                  - gap-[16px]
+                  - w-[602px]
+                  - h-[422px]
+                children:
+                  - component: container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - gap-[16px]
+                      - w-[614px]
+                      - h-[332px]
+                    children:
+                      - component: card [COMP]
+                        tailwindcss:
+                          - w-[190px]
+                          - h-[332px]
+                          - bg-[#ffffff]
+                          - rounded-[20px]
+                        children:
+                          - component: image
+                          - component: play icon [COMP]
+                            tailwindcss:
+                              - w-[24px]
+                              - h-[24px]
+                              - bg-[#ffffff]
+                              - rounded-[4px]
+                          - component: container [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-col
+                              - gap-[4px]
+                              - w-[166px]
+                              - h-[64px]
+                            children:
+                              - content_text: Langkah Mudah Daftar eSIM
+                              - content_text: eSIM Telkomsel
+                      - component: card [COMP]
+                        tailwindcss:
+                          - w-[190px]
+                          - h-[332px]
+                          - bg-[#ffffff]
+                          - rounded-[20px]
+                        children:
+                          - component: image
+                          - component: container [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-col
+                              - gap-[4px]
+                              - w-[170px]
+                              - h-[44px]
+                            children:
+                              - content_text: OPPO Reno 5
+                              - content_text: Device Bundling
+                          - component: play icon [COMP]
+                            tailwindcss:
+                              - w-[24px]
+                              - h-[24px]
+                              - bg-[#ffffff]
+                              - rounded-[4px]
+                      - component: card [COMP]
+                        tailwindcss:
+                          - w-[190px]
+                          - h-[332px]
+                          - bg-[#ffffff]
+                          - rounded-[20px]
+                        children:
+                          - component: image
+                          - component: container [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-col
+                              - gap-[4px]
+                              - w-[170px]
+                              - h-[44px]
+                            children:
+                              - content_text: OPPO Reno 5
+                              - content_text: Device Bundling
+                          - component: play icon [COMP]
+                            tailwindcss:
+                              - w-[24px]
+                              - h-[24px]
+                              - bg-[#ffffff]
+                              - rounded-[4px]
+              - component: button
+                children:
+                  - component: Content
+                    children:
+                      - content_text: Lihat Lebih Banyak
+          - component: left container filter [COMP]
+            tailwindcss:
+              - flex
+              - flex-col
+              - gap-[16px]
+              - w-[270px]
+              - h-[456px]
+            children:
+              - component: container filter dropdown [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-col
+                  - gap-[698px]
+                  - w-[270px]
+                  - h-[48px]
+                children:
+                  - component: filter container dropdown [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - pt-[12px]
+                      - pr-[24px]
+                      - pb-[12px]
+                      - pl-[24px]
+                      - w-[270px]
+                      - h-[48px]
+                      - bg-[#ffffff]
+                      - border
+                      - border-[1px]
+                      - border-[#dfe2e7]
+                      - rounded-[16px]
+                    children:
+                      - component: filter dropdown [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - items-center
+                          - gap-[8px]
+                          - w-[222px]
+                          - h-[24px]
+                        children:
+                          - content_text: 'Sort by: Terbaru'
+                          - component: major / ico_chevron_up
+                            children:
+                              - component: Vector 1093 (Stroke)
+              - component: filter container group [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-row
+                  - gap-[10px]
+                  - pt-[24px]
+                  - pr-[24px]
+                  - pb-[24px]
+                  - pl-[24px]
+                  - w-[270px]
+                  - h-[264px]
+                  - border
+                  - border-[1px]
+                  - border-[#dfe2e7]
+                  - rounded-[16px]
+                children:
+                  - component: filter group [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - gap-[24px]
+                      - w-[222px]
+                      - h-[216px]
+                    children:
+                      - component: filter item [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - gap-[8px]
+                          - w-[222px]
+                          - h-[24px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: item [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[222px]
+                              - h-[24px]
+                            children:
+                              - component: radio container [COMP]
+                                tailwindcss:
+                                  - w-[24px]
+                                  - h-[24px]
+                                  - bg-[#ffffff]
+                                children:
+                                  - component: radio icon [COMP]
+                                    tailwindcss:
+                                      - w-[24px]
+                                      - h-[24px]
+                                    children:
+                                      - component: live area
+                                      - component: keyline shapes
+                                        children:
+                                          - component: circle
+                                          - component: Rectangle
+                                          - component: Vertical Rectangle
+                                          - component: Horizontal Rectangle
+                                      - component: Shadow
+                                      - component: Shadow
+                                      - component: Ellipse
+                                      - component: Ellipse
+                              - content_text: Trending Saat Ini
+                      - component: filter item [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - gap-[8px]
+                          - w-[106px]
+                          - h-[24px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: item [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[222px]
+                              - h-[24px]
+                            children:
+                              - component: radio container [COMP]
+                                tailwindcss:
+                                  - w-[24px]
+                                  - h-[24px]
+                                  - bg-[#ffffff]
+                                children:
+                                  - component: radio icon [COMP]
+                                    tailwindcss:
+                                      - w-[24px]
+                                      - h-[24px]
+                                    children:
+                                      - component: live area
+                                      - component: keyline shapes
+                                        children:
+                                          - component: circle
+                                          - component: Rectangle
+                                          - component: Vertical Rectangle
+                                          - component: Horizontal Rectangle
+                                      - component: Shadow
+                                      - component: Shadow
+                                      - component: Ellipse
+                                      - component: Ellipse
+                              - content_text: Trending Saat Ini
+                      - component: filter item [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - gap-[8px]
+                          - w-[222px]
+                          - h-[24px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: item [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[222px]
+                              - h-[24px]
+                            children:
+                              - component: radio container [COMP]
+                                tailwindcss:
+                                  - w-[24px]
+                                  - h-[24px]
+                                  - bg-[#ffffff]
+                                children:
+                                  - component: radio icon [COMP]
+                                    tailwindcss:
+                                      - w-[24px]
+                                      - h-[24px]
+                                    children:
+                                      - component: live area
+                                      - component: keyline shapes
+                                        children:
+                                          - component: circle
+                                          - component: Rectangle
+                                          - component: Vertical Rectangle
+                                          - component: Horizontal Rectangle
+                                      - component: Shadow
+                                      - component: Shadow
+                                      - component: Ellipse
+                                      - component: Ellipse
+                              - content_text: Trending Saat Ini
+                      - component: filter item [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - gap-[8px]
+                          - w-[222px]
+                          - h-[24px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: item [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[222px]
+                              - h-[24px]
+                            children:
+                              - component: radio container [COMP]
+                                tailwindcss:
+                                  - w-[24px]
+                                  - h-[24px]
+                                  - bg-[#ffffff]
+                                children:
+                                  - component: radio icon [COMP]
+                                    tailwindcss:
+                                      - w-[24px]
+                                      - h-[24px]
+                                    children:
+                                      - component: live area
+                                      - component: keyline shapes
+                                        children:
+                                          - component: circle
+                                          - component: Rectangle
+                                          - component: Vertical Rectangle
+                                          - component: Horizontal Rectangle
+                                      - component: Shadow
+                                      - component: Shadow
+                                      - component: Ellipse
+                                      - component: Ellipse
+                              - content_text: Trending Saat Ini
+                      - component: filter item [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - gap-[8px]
+                          - w-[222px]
+                          - h-[24px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: item [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[8px]
+                              - w-[222px]
+                              - h-[24px]
+                            children:
+                              - component: radio container [COMP]
+                                tailwindcss:
+                                  - w-[24px]
+                                  - h-[24px]
+                                  - bg-[#ffffff]
+                                children:
+                                  - component: radio icon [COMP]
+                                    tailwindcss:
+                                      - w-[24px]
+                                      - h-[24px]
+                                    children:
+                                      - component: live area
+                                      - component: keyline shapes
+                                        children:
+                                          - component: circle
+                                          - component: Rectangle
+                                          - component: Vertical Rectangle
+                                          - component: Horizontal Rectangle
+                                      - component: Shadow
+                                      - component: Shadow
+                                      - component: Ellipse
+                                      - component: Ellipse
+                              - content_text: Trending Saat Ini
+              - component: button
+                children:
+                  - component: Content
+                    children:
+                      - content_text: Apply
+              - component: button
+                children:
+                  - component: Content
+                    children:
+                      - content_text: Reset

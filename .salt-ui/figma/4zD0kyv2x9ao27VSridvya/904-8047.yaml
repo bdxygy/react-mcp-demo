@@ -1,0 +1,1253 @@
+component: Page Wrapper [COMP]
+tailwindcss:
+  - flex
+  - flex-col
+  - items-center
+  - w-[1512px]
+  - h-[982px]
+  - bg-[#ffffff]
+children:
+  - component: Ellipse 1
+  - component: Header [COMP]
+    tailwindcss:
+      - flex
+      - flex-row
+      - justify-between
+      - items-center
+      - gap-[407px]
+      - pt-[12px]
+      - pr-[24px]
+      - pb-[12px]
+      - pl-[24px]
+      - w-[1512px]
+      - h-[56px]
+      - bg-[#ffffff]
+      - border
+      - border-[1px]
+      - border-[#d0d5dd]
+    children:
+      - component: Logo [COMP]
+        tailwindcss:
+          - flex
+          - flex-row
+          - items-end
+          - w-[102px]
+          - h-[20px]
+        children:
+          - content_text: DASHBOARD
+      - component: ContainerFlex [COMP]
+        tailwindcss:
+          - flex
+          - flex-row
+          - items-center
+          - gap-[16px]
+          - w-[445px]
+          - h-[32px]
+        children:
+          - component: Dropdown
+            children:
+              - component: Frame 3
+                children:
+                  - content_text: Title
+                  - content_text: '*'
+              - component: Frame 1
+                children:
+                  - component: Frame 2
+                    children:
+                      - component: Icon / building-2
+                        children:
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                      - content_text: S&P
+                  - component: Icon / chevron-down
+                    children:
+                      - component: Vector
+              - content_text: This is the supporting text
+          - component: Line 3
+          - component: Dropdown
+            children:
+              - component: Frame 33
+                children:
+                  - content_text: US
+              - content_text: Udin Samsudin
+              - component: Icon / chevron-down
+                children:
+                  - component: Vector
+  - component: Main Content [COMP]
+    tailwindcss:
+      - flex
+      - flex-row
+      - justify-center
+      - items-center
+      - gap-[24px]
+      - pr-[24px]
+      - pl-[24px]
+      - w-[1512px]
+      - h-[926px]
+    children:
+      - component: Container [COMP]
+        tailwindcss:
+          - flex
+          - flex-row
+          - justify-center
+          - pt-[16px]
+          - pb-[16px]
+          - w-[1464px]
+          - h-[926px]
+        children:
+          - component: Container Sidebar [COMP]
+            tailwindcss:
+              - flex
+              - flex-col
+              - gap-[16px]
+              - pt-[16px]
+              - pr-[16px]
+              - pb-[16px]
+              - pl-[16px]
+              - w-[242px]
+              - h-[894px]
+              - bg-[#f9fafb]
+              - border
+              - border-[1px]
+              - border-[#d0d5dd]
+            children:
+              - component: Container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-col
+                  - gap-[8px]
+                  - w-[210px]
+                  - h-[54px]
+                children:
+                  - content_text: Projects
+                  - component: Select
+                    children:
+                      - component: Frame 3
+                        children:
+                          - content_text: Title
+                          - content_text: '*'
+                      - component: Frame 1
+                        children:
+                          - component: Frame 2
+                            children:
+                              - component: Icon / building-2
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - content_text: Corporate Intranet Portal
+                          - component: Icon / chevron-down
+                            children:
+                              - component: Vector
+                      - content_text: This is the supporting text
+              - component: Divider [COMP]
+                tailwindcss:
+                  - w-[210px]
+                  - h-[0px]
+                  - border
+                  - border-[1px]
+                  - border-[#d0d5dd]
+              - component: Menu [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-col
+                  - gap-[16px]
+                  - w-[210px]
+                  - h-[524px]
+                children:
+                  - component: Menu Group [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - w-[210px]
+                      - h-[252px]
+                    children:
+                      - component: Button
+                        children:
+                          - component: Icon / layout-dashboard
+                            children:
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Projects Overview
+                      - component: Button
+                        children:
+                          - component: Icon / shield
+                            children:
+                              - component: Vector
+                          - content_text: RAID
+                      - component: Button
+                        children:
+                          - component: Icon / clipboard-list
+                            children:
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                          - content_text: All Tasks
+                      - component: Button
+                        children:
+                          - component: Frame 1984077963
+                            children:
+                              - component: Icon / square-check-big
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - content_text: QACA
+                          - component: Icon / chevron-down
+                            children:
+                              - component: Vector
+                      - component: Button
+                        children:
+                          - component: Icon / square-check-big
+                            children:
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Test Repository
+                      - component: Button
+                        children:
+                          - component: Icon / clipboard-list
+                            children:
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Test Plan
+                      - component: Button
+                        children:
+                          - component: Icon / clipboard-list
+                            children:
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Test Run
+                  - component: Divider [COMP]
+                    tailwindcss:
+                      - w-[210px]
+                      - h-[0px]
+                      - border
+                      - border-[1px]
+                      - border-[#d0d5dd]
+                  - component: Container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - gap-[8px]
+                      - w-[210px]
+                      - h-[94px]
+                    children:
+                      - content_text: My Task
+                      - component: Menu Group [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - w-[210px]
+                          - h-[72px]
+                        children:
+                          - component: Button
+                            children:
+                              - component: Icon / calendar-range
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - content_text: Today and Overdue
+                          - component: Button
+                            children:
+                              - component: Frame 33
+                                children:
+                                  - content_text: US
+                              - content_text: Assigned to Me
+                  - component: Container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - gap-[8px]
+                      - w-[210px]
+                      - h-[130px]
+                    children:
+                      - content_text: Favourites Sprint
+                      - component: Menu Group [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - w-[210px]
+                          - h-[108px]
+                        children:
+                          - component: Button
+                            children:
+                              - content_text: Drop 18.2
+                              - component: Icon / star
+                                children:
+                                  - component: Vector
+                          - component: Button
+                            children:
+                              - content_text: Enhancement Live Query
+                              - component: Icon / star
+                                children:
+                                  - component: Vector
+                          - component: Button
+                            children:
+                              - content_text: Drop 18
+                              - component: Icon / star
+                                children:
+                                  - component: Vector
+              - component: Container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-col
+                  - justify-end
+                  - items-center
+                  - gap-[10px]
+                  - w-[210px]
+                  - h-[236px]
+                children:
+                  - component: Divider [COMP]
+                    tailwindcss:
+                      - w-[210px]
+                      - h-[0px]
+                      - border
+                      - border-[1px]
+                      - border-[#d0d5dd]
+                  - component: Button Left Icon
+                    children:
+                      - component: Icon / settings
+                        children:
+                          - component: Vector
+                          - component: Vector
+                      - content_text: Settings
+                  - component: Buttons Left Icon Center text
+                    children:
+                      - component: Icon / plus
+                        children:
+                          - component: Vector
+                          - component: Vector
+                      - content_text: Create
+                      - component: Icon / chevron-down
+                        children:
+                          - component: Vector
+          - component: Container [COMP]
+            tailwindcss:
+              - flex
+              - flex-col
+              - gap-[16px]
+              - w-[1222px]
+              - h-[894px]
+              - bg-[#ffffff]
+              - border
+              - border-[1px]
+              - border-[#d0d5dd]
+            children:
+              - component: Container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-row
+                  - items-center
+                  - gap-[8px]
+                  - pt-[16px]
+                  - pr-[16px]
+                  - pb-[16px]
+                  - pl-[16px]
+                  - w-[1222px]
+                  - h-[131px]
+                  - bg-[#ffffff]
+                  - border
+                  - border-[1px]
+                  - border-[#d0d5dd]
+                children:
+                  - component: Container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - gap-[16px]
+                      - w-[1190px]
+                      - h-[99px]
+                    children:
+                      - component: Breadcrumbs
+                        children:
+                          - component: Tabs
+                            children:
+                              - component: _Breadcrumb button base
+                                children:
+                                  - content_text: QACA
+                              - component: Icon / chevron-right
+                                children:
+                                  - component: Vector
+                              - component: _Breadcrumb button base
+                                children:
+                                  - content_text: Test Repository
+                              - component: Icon / chevron-right
+                                children:
+                                  - component: Vector
+                              - component: _Breadcrumb button base
+                                children:
+                                  - content_text: ...
+                              - component: Icon / chevron-right
+                                children:
+                                  - component: Vector
+                              - component: _Breadcrumb button base
+                                children:
+                                  - content_text: Team
+                      - component: Container Flex [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - justify-between
+                          - items-center
+                          - gap-[8px]
+                          - w-[1190px]
+                          - h-[55px]
+                        children:
+                          - component: Container [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-col
+                              - gap-[8px]
+                              - w-[158px]
+                              - h-[55px]
+                            children:
+                              - content_text: '{repositoryName}'
+                              - content_text: 7 Suites • 10 Cases
+                          - component: Container Flex[COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - justify-center
+                              - items-center
+                              - gap-[8px]
+                              - w-[200px]
+                              - h-[36px]
+                            children:
+                              - component: Buttons/Button
+                                children:
+                                  - component: Icon / plus
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                  - component: Text padding
+                                    children:
+                                      - content_text: Create New
+                                  - component: Icon / chevron-down
+                                    children:
+                                      - component: Vector
+                              - component: Buttons/Button
+                                children:
+                                  - component: Icon / ellipsis
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+              - component: Container Flex [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-row
+                  - justify-between
+                  - gap-[16px]
+                  - w-[1222px]
+                  - h-[40px]
+                children:
+                  - component: Container Flex [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - items-center
+                      - gap-[8px]
+                      - pr-[16px]
+                      - pl-[16px]
+                      - w-[451px]
+                      - h-[40px]
+                    children:
+                      - component: Input field
+                        children:
+                          - component: Input with label
+                            children:
+                              - content_text: Email
+                              - component: Input
+                                children:
+                                  - component: Content
+                                    children:
+                                      - component: Icon / search
+                                        children:
+                                          - component: Vector
+                                          - component: Vector
+                                      - content_text: Search by Suites/Case
+                                  - component: Help icon
+                                    children:
+                                      - component: help-circle
+                                        children:
+                                          - component: Icon
+                          - content_text: This is a hint text to help user.
+                      - component: Buttons/Button
+                        children:
+                          - component: Icon / list-filter
+                            children:
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                          - component: Text padding
+                            children:
+                              - content_text: Filter
+                          - component: Icon / chevron-down
+                            children:
+                              - component: Vector
+                  - component: Container Flex [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - items-center
+                      - gap-[8px]
+                      - pr-[16px]
+                      - pl-[16px]
+                      - w-[451px]
+                      - h-[40px]
+                    children:
+                      - component: Input field
+                        children:
+                          - component: Input with label
+                            children:
+                              - content_text: Email
+                              - component: Input
+                                children:
+                                  - component: Content
+                                    children:
+                                      - component: Icon / search
+                                        children:
+                                          - component: Vector
+                                          - component: Vector
+                                      - content_text: Search by Suites/Case
+                                  - component: Help icon
+                                    children:
+                                      - component: help-circle
+                                        children:
+                                          - component: Icon
+                          - content_text: This is a hint text to help user.
+                      - component: Buttons/Button
+                        children:
+                          - component: Icon / list-filter
+                            children:
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                          - component: Text padding
+                            children:
+                              - content_text: Filter
+                          - component: Icon / chevron-down
+                            children:
+                              - component: Vector
+              - component: Container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-row
+                  - w-[1222px]
+                  - h-[691px]
+                  - border-[#dee1e7]
+                children:
+                  - component: Container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - w-[297px]
+                      - h-[691px]
+                      - bg-[#ffffff]
+                      - border
+                      - border-[1px]
+                      - border-[#d0d5dd]
+                    children:
+                      - component: Container Flex [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - justify-between
+                          - items-center
+                          - gap-[10px]
+                          - pt-[8px]
+                          - pr-[16px]
+                          - pb-[8px]
+                          - pl-[16px]
+                          - w-[297px]
+                          - h-[40px]
+                          - border
+                          - border-[1px]
+                          - border-[#d0d5dd]
+                        children:
+                          - content_text: Suites
+                          - component: Frame 1984078038
+                            children:
+                              - component: Icon / plus
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Icon / panel-left
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                      - component: Container [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - gap-[8px]
+                          - pt-[8px]
+                          - pr-[8px]
+                          - pb-[8px]
+                          - pl-[8px]
+                          - w-[297px]
+                          - h-[253px]
+                        children:
+                          - component: Accordion Group [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-col
+                              - w-[281px]
+                              - h-[237px]
+                            children:
+                              - component: Accordion Group [COMP]
+                                tailwindcss:
+                                  - flex
+                                  - flex-row
+                                  - justify-between
+                                  - items-center
+                                  - gap-[8px]
+                                  - pt-[12px]
+                                  - pr-[8px]
+                                  - pb-[12px]
+                                  - pl-[8px]
+                                  - w-[281px]
+                                  - h-[40px]
+                                  - border
+                                  - border-[1px]
+                                  - border-[#d0d5dd]
+                                  - rounded-[8px]
+                                children:
+                                  - component: Frame 1984078041
+                                    children:
+                                      - component: Icon / chevron-down
+                                        children:
+                                          - component: Vector
+                                      - content_text: Authorization
+                                  - component: Icon / ellipsis-vertical
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                              - component: Accordion [COMP]
+                                tailwindcss:
+                                  - flex
+                                  - flex-row
+                                  - justify-center
+                                  - items-end
+                                  - gap-[8px]
+                                  - w-[281px]
+                                  - h-[48px]
+                                children:
+                                  - component: Frame 1984078049
+                                    children:
+                                      - component: Icon / chevron-down
+                                        children:
+                                          - component: Vector
+                                      - component: Line 25
+                                  - component: Frame 1984078050
+                                    children:
+                                      - component: Frame 1984078041
+                                        children:
+                                          - component: Icon / chevron-up
+                                            children:
+                                              - component: Vector
+                                          - content_text: Login via Email
+                                      - component: Icon / ellipsis-vertical
+                                        children:
+                                          - component: Vector
+                                          - component: Vector
+                                          - component: Vector
+                              - component: Cardion [COMP]
+                                tailwindcss:
+                                  - flex
+                                  - flex-row
+                                  - justify-center
+                                  - items-center
+                                  - gap-[8px]
+                                  - w-[281px]
+                                  - h-[59px]
+                                children:
+                                  - component: Frame 1984078049
+                                    children:
+                                      - component: Icon / chevron-down
+                                        children:
+                                          - component: Vector
+                                      - component: Line 25
+                                      - component: Icon / chevron-down
+                                        children:
+                                          - component: Vector
+                                      - component: Frame 1984078052
+                                        children:
+                                          - component: Line 26
+                                          - component: Line 27
+                                  - component: Frame 1984078050
+                                    children:
+                                      - content_text: Error Case
+                                      - component: Icon / ellipsis-vertical
+                                        children:
+                                          - component: Vector
+                                          - component: Vector
+                                          - component: Vector
+                              - component: Cardion [COMP]
+                                tailwindcss:
+                                  - flex
+                                  - flex-row
+                                  - justify-center
+                                  - items-center
+                                  - gap-[8px]
+                                  - w-[281px]
+                                  - h-[40px]
+                                children:
+                                  - component: Frame 1984078049
+                                    children:
+                                      - component: Icon / chevron-down
+                                        children:
+                                          - component: Vector
+                                      - component: Line 25
+                                  - component: Frame 1984078050
+                                    children:
+                                      - content_text: Login via OTP
+                                      - component: Icon / ellipsis-vertical
+                                        children:
+                                          - component: Vector
+                                          - component: Vector
+                                          - component: Vector
+                              - component: Cardion [COMP]
+                                tailwindcss:
+                                  - flex
+                                  - flex-row
+                                  - justify-center
+                                  - items-center
+                                  - gap-[8px]
+                                  - w-[281px]
+                                  - h-[59px]
+                                children:
+                                  - component: Frame 1984078049
+                                    children:
+                                      - component: Icon / chevron-down
+                                        children:
+                                          - component: Vector
+                                      - component: Frame 1984078052
+                                        children:
+                                          - component: Line 26
+                                          - component: Line 27
+                                  - component: Frame 1984078050
+                                    children:
+                                      - content_text: Login via Phone
+                                      - component: Icon / ellipsis-vertical
+                                        children:
+                                          - component: Vector
+                                          - component: Vector
+                                          - component: Vector
+                          - component: Frame 2608216
+                            children:
+                              - component: Frame 1984078041
+                                children:
+                                  - component: Icon / chevron-up
+                                    children:
+                                      - component: Vector
+                                  - content_text: Dashboard
+                              - component: Icon / ellipsis-vertical
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Frame 2608217
+                            children:
+                              - component: Frame 1984078041
+                                children:
+                                  - component: Icon / chevron-up
+                                    children:
+                                      - component: Vector
+                                  - content_text: Project
+                              - component: Icon / ellipsis-vertical
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                  - component: Container [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-col
+                      - gap-[10px]
+                      - pt-[12px]
+                      - pr-[12px]
+                      - pb-[12px]
+                      - pl-[12px]
+                      - w-[925px]
+                      - h-[691px]
+                      - bg-[#f9fafb]
+                      - rounded-[10px]
+                    children:
+                      - component: Container Accordion Group [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - w-[901px]
+                          - h-[329px]
+                        children:
+                          - component: Accordion List Group [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-col
+                              - gap-[8px]
+                              - w-[901px]
+                              - h-[178px]
+                              - bg-[#ffffff]
+                              - border
+                              - border-[1px]
+                              - border-[#d0d5dd]
+                              - rounded-[8px]
+                            children:
+                              - component: Frame 1984078047
+                                children:
+                                  - component: Accordion Trigger [COMP]
+                                    tailwindcss:
+                                      - flex
+                                      - flex-row
+                                      - justify-between
+                                      - items-center
+                                      - gap-[10px]
+                                      - pt-[10px]
+                                      - pr-[10px]
+                                      - pb-[10px]
+                                      - pl-[10px]
+                                      - w-[901px]
+                                      - h-[48px]
+                                      - border
+                                      - border-[1px]
+                                      - border-[#d0d5dd]
+                                    children:
+                                      - component: Frame 1984078055
+                                        children:
+                                          - component: Checkbox
+                                            children:
+                                              - component: _Checkbox base
+                                          - component: Icon / chevron-down
+                                            children:
+                                              - component: Vector
+                                          - content_text: Authorization
+                                          - component: Badge
+                                            children:
+                                              - content_text: '3'
+                                      - component: Frame 1984078056
+                                        children:
+                                          - component: Icon / plus
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector
+                                  - component: Container List Accordion [COMP]
+                                    tailwindcss:
+                                      - flex
+                                      - flex-col
+                                      - items-center
+                                      - w-[901px]
+                                      - h-[130px]
+                                    children:
+                                      - component: Table Header [COMP]
+                                        tailwindcss:
+                                          - flex
+                                          - flex-row
+                                          - items-center
+                                          - gap-[32px]
+                                          - pt-[12px]
+                                          - pr-[12px]
+                                          - pb-[12px]
+                                          - pl-[12px]
+                                          - w-[901px]
+                                          - h-[42px]
+                                          - border
+                                          - border-[1px]
+                                          - border-[#d0d5dd]
+                                        children:
+                                          - component: Checkbox
+                                            children:
+                                              - component: _Checkbox base
+                                          - content_text: Priority
+                                          - content_text: Code
+                                          - content_text: Test Case Title
+                                      - component: Table Item [COMP]
+                                        tailwindcss:
+                                          - flex
+                                          - flex-row
+                                          - items-center
+                                          - gap-[32px]
+                                          - pt-[12px]
+                                          - pr-[12px]
+                                          - pb-[12px]
+                                          - pl-[12px]
+                                          - w-[901px]
+                                          - h-[44px]
+                                          - border
+                                          - border-[1px]
+                                          - border-[#d0d5dd]
+                                        children:
+                                          - component: Frame 1984078058
+                                            children:
+                                              - component: Checkbox
+                                                children:
+                                                  - component: _Checkbox base
+                                              - component: Frame 1984078057
+                                                children:
+                                                  - component: Icon / equal-approximately
+                                                    children:
+                                                      - component: Vector
+                                                      - component: Vector
+                                                  - component: Frame 4
+                                                    children:
+                                                      - content_text: Medium
+                                                      - content_text: Second Line
+                                              - content_text: PQ-01
+                                              - content_text: User get invitation email from admin
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector
+                                      - component: Table Item [COMP]
+                                        tailwindcss:
+                                          - flex
+                                          - flex-row
+                                          - items-center
+                                          - gap-[32px]
+                                          - pt-[12px]
+                                          - pr-[12px]
+                                          - pb-[12px]
+                                          - pl-[12px]
+                                          - w-[901px]
+                                          - h-[44px]
+                                          - border
+                                          - border-[1px]
+                                          - border-[#d0d5dd]
+                                        children:
+                                          - component: Frame 1984078058
+                                            children:
+                                              - component: Checkbox
+                                                children:
+                                                  - component: _Checkbox base
+                                              - component: Frame 1984078057
+                                                children:
+                                                  - component: Icon / chevrons-down
+                                                    children:
+                                                      - component: Vector
+                                                      - component: Vector
+                                                  - component: Frame 4
+                                                    children:
+                                                      - content_text: Low
+                                                      - content_text: Second Line
+                                              - content_text: PQ-03
+                                              - content_text: User fails to receive invitation email
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector
+                          - component: Accordion List Group [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - justify-center
+                              - items-end
+                              - gap-[8px]
+                              - w-[901px]
+                              - h-[151px]
+                              - rounded-[8px]
+                            children:
+                              - component: Frame 1984078049
+                                children:
+                                  - component: Icon / chevron-down
+                                    children:
+                                      - component: Vector
+                                  - component: Frame 1984078052
+                                    children:
+                                      - component: Line 26
+                              - component: Frame
+                                children:
+                                  - component: Accordion Trigger [COMP]
+                                    tailwindcss:
+                                      - flex
+                                      - flex-row
+                                      - justify-between
+                                      - items-center
+                                      - gap-[10px]
+                                      - pt-[10px]
+                                      - pr-[10px]
+                                      - pb-[10px]
+                                      - pl-[10px]
+                                      - w-[871px]
+                                      - h-[48px]
+                                      - border
+                                      - border-[1px]
+                                      - border-[#d0d5dd]
+                                    children:
+                                      - component: Frame 1984078055
+                                        children:
+                                          - component: Checkbox
+                                            children:
+                                              - component: _Checkbox base
+                                          - component: Icon / chevron-down
+                                            children:
+                                              - component: Vector
+                                          - content_text: Login via Email
+                                          - component: Badge
+                                            children:
+                                              - content_text: '1'
+                                      - component: Frame 1984078056
+                                        children:
+                                          - component: Icon / plus
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector
+                                  - component: Container List Accordion [COMP]
+                                    tailwindcss:
+                                      - flex
+                                      - flex-col
+                                      - items-center
+                                      - w-[871px]
+                                      - h-[86px]
+                                    children:
+                                      - component: Table Header [COMP]
+                                        tailwindcss:
+                                          - flex
+                                          - flex-row
+                                          - items-center
+                                          - gap-[32px]
+                                          - pt-[12px]
+                                          - pr-[12px]
+                                          - pb-[12px]
+                                          - pl-[12px]
+                                          - w-[871px]
+                                          - h-[42px]
+                                          - border
+                                          - border-[1px]
+                                          - border-[#d0d5dd]
+                                        children:
+                                          - component: Checkbox
+                                            children:
+                                              - component: _Checkbox base
+                                          - content_text: Priority
+                                          - content_text: Code
+                                          - content_text: Test Case Title
+                                      - component: Table Item [COMP]
+                                        tailwindcss:
+                                          - flex
+                                          - flex-row
+                                          - items-center
+                                          - gap-[32px]
+                                          - pt-[12px]
+                                          - pr-[12px]
+                                          - pb-[12px]
+                                          - pl-[12px]
+                                          - w-[871px]
+                                          - h-[44px]
+                                          - border
+                                          - border-[1px]
+                                          - border-[#d0d5dd]
+                                        children:
+                                          - component: Frame 1984078058
+                                            children:
+                                              - component: Checkbox
+                                                children:
+                                                  - component: _Checkbox base
+                                              - component: Frame 1984078057
+                                                children:
+                                                  - component: Icon / equal-approximately
+                                                    children:
+                                                      - component: Vector
+                                                      - component: Vector
+                                                  - component: Frame 4
+                                                    children:
+                                                      - content_text: Medium
+                                                      - content_text: Second Line
+                                              - content_text: PQ-01
+                                              - content_text: User get invitation email from admin
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector
+                          - component: Frame 1984078047
+                            children:
+                              - component: Frame 1984078056
+                                children:
+                                  - component: Icon / chevron-down
+                                    children:
+                                      - component: Vector
+                                  - component: Frame 1984078052
+                                    children:
+                                      - component: Line 26
+                              - component: Frame 1984078055
+                                children:
+                                  - component: Icon / chevron-down
+                                    children:
+                                      - component: Vector
+                                  - component: Frame 1984078052
+                                    children:
+                                      - component: Line 26
+                                      - component: Line 27
+                              - component: Frame 1984078053
+                                children:
+                                  - component: Frame 1984078046
+                                    children:
+                                      - component: Frame 1984078055
+                                        children:
+                                          - component: Checkbox
+                                            children:
+                                              - component: _Checkbox base
+                                          - component: Icon / chevron-down
+                                            children:
+                                              - component: Vector
+                                          - content_text: Error Case
+                                          - component: Badge
+                                            children:
+                                              - content_text: '1'
+                                      - component: Frame 1984078056
+                                        children:
+                                          - component: Icon / plus
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector
+                                  - component: Frame 1984078045
+                                    children:
+                                      - component: Frame 2608292
+                                        children:
+                                          - component: Checkbox
+                                            children:
+                                              - component: _Checkbox base
+                                          - content_text: Priority
+                                          - content_text: Code
+                                          - content_text: Test Case Title
+                                      - component: Frame 2608294
+                                        children:
+                                          - component: Frame 1984078058
+                                            children:
+                                              - component: Checkbox
+                                                children:
+                                                  - component: _Checkbox base
+                                              - component: Frame 1984078057
+                                                children:
+                                                  - component: Icon / equal-approximately
+                                                    children:
+                                                      - component: Vector
+                                                      - component: Vector
+                                                  - component: Frame 4
+                                                    children:
+                                                      - content_text: Medium
+                                                      - content_text: Second Line
+                                              - content_text: PQ-01
+                                              - content_text: User get invitation email from admin
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector
+                          - component: Frame 1984078048
+                            children:
+                              - component: Frame 1984078054
+                                children:
+                                  - component: Icon / chevron-down
+                                    children:
+                                      - component: Vector
+                                  - component: Frame 1984078052
+                                    children:
+                                      - component: Line 26
+                                      - component: Line 27
+                              - component: Frame 1984078053
+                                children:
+                                  - component: Frame 1984078046
+                                    children:
+                                      - component: Frame 1984078055
+                                        children:
+                                          - component: Checkbox
+                                            children:
+                                              - component: _Checkbox base
+                                          - component: Icon / chevron-down
+                                            children:
+                                              - component: Vector
+                                          - content_text: Login via OTP
+                                          - component: Badge
+                                            children:
+                                              - content_text: '1'
+                                      - component: Frame 1984078056
+                                        children:
+                                          - component: Icon / plus
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector
+                                  - component: Frame 1984078045
+                                    children:
+                                      - component: Frame 2608292
+                                        children:
+                                          - component: Checkbox
+                                            children:
+                                              - component: _Checkbox base
+                                          - content_text: Priority
+                                          - content_text: Code
+                                          - content_text: Test Case Title
+                                      - component: Frame 2608294
+                                        children:
+                                          - component: Frame 1984078058
+                                            children:
+                                              - component: Checkbox
+                                                children:
+                                                  - component: _Checkbox base
+                                              - component: Frame 1984078057
+                                                children:
+                                                  - component: Icon / equal-approximately
+                                                    children:
+                                                      - component: Vector
+                                                      - component: Vector
+                                                  - component: Frame 4
+                                                    children:
+                                                      - content_text: Medium
+                                                      - content_text: Second Line
+                                              - content_text: PQ-01
+                                              - content_text: User get invitation email from admin
+                                          - component: Icon / ellipsis-vertical
+                                            children:
+                                              - component: Vector
+                                              - component: Vector
+                                              - component: Vector

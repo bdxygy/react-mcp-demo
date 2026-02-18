@@ -1,0 +1,65 @@
+/* Google Fonts - Poppins - must be before tailwindcss */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+/* Base Color Variables */
+:root {
+  --primary-50: #fef2f2;
+  --primary-100: #fee2e2;
+  --primary-200: #fecaca;
+  --primary-300: #fca5a5;
+  --primary-400: #f87171;
+  --primary-500: #e3242b;
+  --primary-600: #dc2626;
+  --primary-700: #b91c1c;
+  --primary-800: #991b1b;
+  --primary-900: #7f1d1d;
+  --primary-950: #450a0a;
+  --primary: #e3242b;
+  --secondary-50: #f0f9ff;
+  --secondary-100: #e0f2fe;
+  --secondary-200: #bae6fd;
+  --secondary-300: #7dd3fc;
+  --secondary-400: #38bdf8;
+  --secondary-500: #0ea5e9;
+  --secondary-600: #0284c7;
+  --secondary-700: #0369a1;
+  --secondary-800: #075985;
+  --secondary-900: #0c4a6e;
+  --secondary-950: #082f49;
+  --secondary: #0ea5e9;
+  --background: #ffffff;
+  --foreground: #09090b;
+  --border: #e4e4e7;
+  --focus: #e3242b;
+  --ring: #e3242b8c;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --popover: #ffffff;
+  --popover-foreground: #09090b;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --input: #ffffff;
+  --input-foreground: #09090b;
+}
+
+/* Apply base color to body */
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Focus styles for accessibility */
+*:focus {
+  outline-color: var(--focus);
+  outline-width: 2px;
+  outline-offset: 2px;
+}
+
+/* Ring styles for focus-visible */
+*:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}

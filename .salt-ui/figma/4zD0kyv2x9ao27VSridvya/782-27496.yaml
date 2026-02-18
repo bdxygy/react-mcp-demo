@@ -1,0 +1,1182 @@
+component: Container [COMP]
+tailwindcss:
+  - flex
+  - flex-col
+  - items-center
+  - w-[1512px]
+  - h-[982px]
+  - bg-[#ffffff]
+children:
+  - component: BackgroundColor [COMP]
+    tailwindcss:
+      - w-[311px]
+      - h-[311px]
+      - bg-[#2b7fff]
+  - component: Header [COMP]
+    tailwindcss:
+      - flex
+      - flex-row
+      - justify-between
+      - items-center
+      - gap-[407px]
+      - pt-[12px]
+      - pr-[24px]
+      - pb-[12px]
+      - pl-[24px]
+      - w-[1512px]
+      - h-[56px]
+      - bg-[#ffffff]
+      - border
+      - border-[1px]
+      - border-[#d0d5dd]
+    children:
+      - component: Logo [COMP]
+        tailwindcss:
+          - flex
+          - flex-row
+          - items-end
+          - w-[102px]
+          - h-[20px]
+        children:
+          - content_text: DASHBOARD
+      - component: ContainerFlex [COMP]
+        tailwindcss:
+          - flex
+          - flex-row
+          - items-center
+          - gap-[16px]
+          - w-[445px]
+          - h-[32px]
+        children:
+          - component: Dropdown
+            children:
+              - component: Frame 3
+                children:
+                  - content_text: Title
+                  - content_text: '*'
+              - component: Frame 1
+                children:
+                  - component: Frame 2
+                    children:
+                      - component: Icon / building-2
+                        children:
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                      - content_text: S&P
+                  - component: Icon / chevron-down
+                    children:
+                      - component: Vector
+              - content_text: This is the supporting text
+          - component: Line 3
+          - component: Dropdown
+            children:
+              - component: Frame 33
+                children:
+                  - content_text: US
+              - content_text: Udin Samsudin
+              - component: Icon / chevron-down
+                children:
+                  - component: Vector
+  - component: PageWrapper [COMP]
+    tailwindcss:
+      - flex
+      - flex-row
+      - justify-center
+      - items-center
+      - gap-[24px]
+      - pr-[24px]
+      - pl-[24px]
+      - w-[1512px]
+      - h-[926px]
+    children:
+      - component: ContainerCenter [COMP]
+        tailwindcss:
+          - flex
+          - flex-row
+          - justify-center
+          - pt-[16px]
+          - pb-[16px]
+          - w-[1464px]
+          - h-[926px]
+        children:
+          - component: ContainerPadding [COMP]
+            tailwindcss:
+              - flex
+              - flex-col
+              - gap-[16px]
+              - w-[1464px]
+              - h-[894px]
+              - bg-[#ffffff]
+              - border
+              - border-[1px]
+              - border-[#d0d5dd]
+              - rounded-[8px]
+            children:
+              - component: Container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-col
+                  - gap-[16px]
+                  - pt-[16px]
+                  - pr-[16px]
+                  - pl-[16px]
+                  - w-[1464px]
+                  - h-[190px]
+                  - bg-[#ffffff]
+                  - border
+                  - border-[1px]
+                  - border-[#d0d5dd]
+                children:
+                  - component: Breadcrumb
+                    children:
+                      - component: Icon / menu
+                        children:
+                          - component: Vector
+                          - component: Vector
+                          - component: Vector
+                      - component: Breadcrumb Items
+                        children:
+                          - content_text: Projects
+                      - content_text: /
+                      - component: Breadcrumb Items
+                        children:
+                          - content_text: Corporate Intranet Portal
+                  - component: ContainerFlex [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - justify-between
+                      - items-center
+                      - gap-[16px]
+                      - w-[1432px]
+                      - h-[85px]
+                    children:
+                      - component: ContainerColumn [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - gap-[8px]
+                          - w-[269px]
+                          - h-[85px]
+                        children:
+                          - component: Badge [COMP]
+                            tailwindcss:
+                              - flex
+                              - flex-row
+                              - items-center
+                              - gap-[16px]
+                              - w-[269px]
+                              - h-[22px]
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: PRD
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Frame 2608358
+                            children:
+                              - content_text: Corporate Intranet Portal
+                          - content_text: Last Updated at October 24, 2025
+                      - component: Switcher [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - items-center
+                          - gap-[8px]
+                          - w-[80px]
+                          - h-[24px]
+                        children:
+                          - component: Switch
+                            children:
+                              - component: Background
+                              - component: Toggle
+                          - content_text: Active
+                  - component: Tabs [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - w-[362px]
+                      - h-[38px]
+                    children:
+                      - component: Tabs
+                        children:
+                          - component: Icon / chevrons-up-down
+                            children:
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Summary
+                      - component: Component 2
+                        children:
+                          - component: Icon / chevrons-up-down
+                            children:
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Members
+                      - component: Component 3
+                        children:
+                          - component: Icon / chevrons-up-down
+                            children:
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Sprints
+                      - component: Component 7
+                        children:
+                          - component: Icon / chevrons-up-down
+                            children:
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Backlog
+                      - component: Component 8
+                        children:
+                          - component: Icon / chevrons-up-down
+                            children:
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Operations
+              - component: ContainerFlex [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-row
+                  - justify-between
+                  - items-center
+                  - gap-[16px]
+                  - pr-[16px]
+                  - pl-[16px]
+                  - w-[1464px]
+                  - h-[32px]
+                children:
+                  - component: ContainerFlex [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - justify-center
+                      - items-center
+                      - gap-[8px]
+                      - w-[335px]
+                      - h-[32px]
+                    children:
+                      - content_text: All Backlog
+                      - component: Badge [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - justify-center
+                          - items-center
+                          - gap-[10px]
+                          - pt-[4px]
+                          - pr-[8px]
+                          - pb-[4px]
+                          - pl-[8px]
+                          - w-[30px]
+                          - h-[22px]
+                          - border
+                          - border-[1px]
+                          - border-[#d0d5dd]
+                          - rounded-[50px]
+                        children:
+                          - content_text: '19'
+                      - component: InputSearch [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-col
+                          - gap-[4px]
+                          - w-[187px]
+                          - h-[32px]
+                        children:
+                          - component: Frame 3
+                            children:
+                              - content_text: Title
+                              - content_text: '*'
+                          - component: Frame 1
+                            children:
+                              - component: Frame 2
+                                children:
+                                  - component: Icon / search
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: Search Backlog
+                              - component: Icon / chevron-down
+                                children:
+                                  - component: Vector
+                          - content_text: This is the supporting text
+                  - component: FilterBar [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - items-center
+                      - gap-[8px]
+                      - w-[139px]
+                      - h-[32px]
+                    children:
+                      - component: Button
+                        children:
+                          - component: Icon / list-filter
+                            children:
+                              - component: Vector
+                              - component: Vector
+                              - component: Vector
+                          - content_text: Add Sprint
+                          - component: Icon / chevron-down
+                            children:
+                              - component: Vector
+                      - component: Button
+                        children:
+                          - component: Icon / plus
+                            children:
+                              - component: Vector
+                              - component: Vector
+                          - content_text: ' Create'
+                          - component: Icon / chevron-down
+                            children:
+                              - component: Vector
+              - component: Container [COMP]
+                tailwindcss:
+                  - flex
+                  - flex-col
+                  - gap-[8px]
+                  - pr-[16px]
+                  - pl-[16px]
+                  - w-[1464px]
+                  - h-[336px]
+                children:
+                  - component: Table
+                    children:
+                      - component: Frame 1
+                        children:
+                          - component: Header
+                            children:
+                              - content_text: Name
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: '[BE] Diagram Sync'
+                                  - content_text: Dev • 1-322--405
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: '[BE] Refaactor Modal Title'
+                                  - content_text: Dev • 1-304-322
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: '[Creative] User Research'
+                                  - content_text: Dev • 8-223--485
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: '[FE] Assesment Modal DIalog'
+                                  - content_text: Ops • 1-394-493
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: '[QA] Test Case Creation'
+                                  - content_text: Ops • 4-392-474
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                      - component: Frame 9
+                        children:
+                          - component: Header
+                            children:
+                              - content_text: Key
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: SCIP-321
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: SCIP-214
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: SCIP-332
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: SCIP-425
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: SCIP-436
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                      - component: Frame 10
+                        children:
+                          - component: Header
+                            children:
+                              - content_text: Label
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / tag
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: Developer
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / tag
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: Developer
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / tag
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: Creative
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / tag
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: Developer
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / tag
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: QA
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                      - component: Frame 7
+                        children:
+                          - component: Header
+                            children:
+                              - content_text: Priority
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / equal-approximately
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: Medium
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / equal-approximately
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: Medium
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / equal-approximately
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: Medium
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / equal-approximately
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: Medium
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / equal-approximately
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: Medium
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                      - component: Frame 8
+                        children:
+                          - component: Header
+                            children:
+                              - content_text: Assignee
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 2608383
+                                children:
+                                  - component: Frame 33
+                                  - content_text: Ridwan Camel
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 2608383
+                                children:
+                                  - component: Frame 33
+                                  - content_text: Ridwan Camel
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 2608382
+                                children:
+                                  - component: Frame 33
+                                  - content_text: Bahlil Ente
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 2608383
+                                children:
+                                  - component: Frame 33
+                                  - content_text: Ridwan Camel
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 2608382
+                                children:
+                                  - component: Frame 33
+                                  - content_text: Bahlil Ente
+                      - component: Frame 11
+                        children:
+                          - component: Header
+                            children:
+                              - content_text: End Date
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: 22-Jan-2024
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: 03-Sep-2025
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: 24-Oct-2025
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: 10-May-2025
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / circle-dot-dashed
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - component: Frame 4
+                                children:
+                                  - content_text: 14-Feb-2025
+                                  - content_text: Second Line
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                      - component: Frame 6
+                        children:
+                          - component: Header
+                            children:
+                              - content_text: Status
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / circle-dashed
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: To Do
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / circle-dashed
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: To Do
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / circle-dashed
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: To Do
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / circle-dashed
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: To Do
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                          - component: Body
+                            children:
+                              - component: Badges
+                                children:
+                                  - component: Icon / circle-dashed
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                      - component: Vector
+                                  - content_text: To Do
+                                  - component: Icon / chevrons-up-down
+                                    children:
+                                      - component: Vector
+                                      - component: Vector
+                      - component: Frame 3
+                        children:
+                          - component: Header
+                            children:
+                              - content_text: Action
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / ellipsis-vertical
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - content_text: Item
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / ellipsis-vertical
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - content_text: Item
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / ellipsis-vertical
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - content_text: Item
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / ellipsis-vertical
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - content_text: Item
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                          - component: Body
+                            children:
+                              - component: Icon / ellipsis-vertical
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                                  - component: Vector
+                              - content_text: Item
+                              - component: Icon / chevrons-up-down
+                                children:
+                                  - component: Vector
+                                  - component: Vector
+                  - component: ContainerFlex [COMP]
+                    tailwindcss:
+                      - flex
+                      - flex-row
+                      - justify-between
+                      - items-center
+                      - gap-[16px]
+                      - w-[1432px]
+                      - h-[40px]
+                    children:
+                      - content_text: Showing 5 of 39 data
+                      - component: Pagination [COMP]
+                        tailwindcss:
+                          - flex
+                          - flex-row
+                          - items-center
+                          - w-[284px]
+                          - h-[40px]
+                          - bg-[#ffffff]
+                        children:
+                          - component: Items
+                            children:
+                              - component: Icon / chevron-left
+                                children:
+                                  - component: Vector
+                          - component: Items
+                            children:
+                              - content_text: '1'
+                          - component: Items
+                            children:
+                              - content_text: '2'
+                          - component: Items
+                            children:
+                              - content_text: '3'
+                          - component: Items
+                            children:
+                              - content_text: ...
+                          - component: Items
+                            children:
+                              - content_text: '5'
+                          - component: Items
+                            children:
+                              - component: Icon / chevron-right
+                                children:
+                                  - component: Vector
